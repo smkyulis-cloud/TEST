@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(184, 30, 120);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.foto-container {
+    text-align: center;
+}
+
+.nav-container {
+    max-width: 1800px;
+     height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(219, 218, 224);
+    background-color: hotpink;
+}
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav-links a {
+    color:white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.header {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 30%;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
